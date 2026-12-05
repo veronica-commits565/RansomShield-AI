@@ -1,0 +1,15 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-dotenv>=1.0
+scikit-learn>=1.4
+pandas>=2.1
+numpy>=1.26
+joblib>=1.3
+watchdog>=4.0
+psutil>=5.9
+reportlab>=4.0
+pytest>=8.0
+httpx>=0.27
+# Optional Gemini integration:
+google-genai>=1.0
+python-multipart>=0.0.9

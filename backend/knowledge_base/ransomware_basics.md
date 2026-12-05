@@ -1,0 +1,3 @@
+Ransomware is malicious software that attempts to deny access to files or systems, often by encrypting data. Common warning signs can include unusually rapid file modifications, mass renaming, unexpected file extensions, deletion of backups, and suspicious processes. A single file event is not proof of ransomware; activity patterns and context must be reviewed.
+
+Safe response guidance: stop interacting with suspicious files, preserve logs, notify the responsible administrator, and disconnect a device from shared networks only when compromise is reasonably suspected and the action is authorised. Do not pay or contact an attacker based solely on an alert. Restore data only from clean, verified backups after the cause has been addressed.

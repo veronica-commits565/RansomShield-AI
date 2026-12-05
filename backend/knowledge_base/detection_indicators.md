@@ -1,0 +1,3 @@
+Behaviour-based ransomware detection can consider file create, modify, delete and rename rates within a time window. A high volume of renames combined with a burst of modifications may be suspicious. False positives can occur during software updates, bulk file copies, backups, photo imports, and legitimate batch processing. Detection scores are indicators for review, not proof of malicious activity.
+
+Good practice for a student demonstration: use a dedicated test folder and a harmless simulator that creates, modifies and renames dummy files. Never test ransomware against personal or production data. Keep a record of the observed event counts, the model output, the agent risk assessment and the limitations of the small training dataset.
